@@ -1,0 +1,28 @@
+# Build outputs
+bin/
+*.exe
+*.obj
+*.pdb
+*.ilk
+
+# Test results
+test-results-*.txt
+test-output.txt
+test-results.txt
+
+# Temporary files
+*.backup
+temp-*.ps1
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.sln.docstates
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Test VHD files (if accidentally left in workspace)
+*.vhd
